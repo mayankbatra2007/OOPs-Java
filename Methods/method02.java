@@ -4,6 +4,7 @@ public class method02 {
     public static void main(String[] args) {
         int r1 = add(2, 3);
         int r2 = add(2,3,4);
+        System.out.println(r1+r2);
     }
     // compile time polymorphism
     static int add(int a, int b){
